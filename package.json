@@ -1,0 +1,23 @@
+{
+  "name": "sunbeam-internship",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000S\u0000u\u0000n\u0000b\u0000e\u0000a\u0000m\u0000-\u0000I\u0000n\u0000t\u0000e\u0000r\u0000n\u0000s\u0000h\u0000i\u0000p\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sapakalsushil-tech/Sunbeam-Internship.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sapakalsushil-tech/Sunbeam-Internship/issues"
+  },
+  "homepage": "https://github.com/sapakalsushil-tech/Sunbeam-Internship#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}

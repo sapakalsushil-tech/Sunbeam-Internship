@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>    
+<meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">     
+<title>Counter Application</title>
+
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #eef4ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        background: rgb(253, 251, 251);
+        width: 90%;
+        max-width: 700px;
+        padding: 30px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        margin-bottom: 35px;
+    }
+
+    #count {
+        background: #eeeeee;
+        padding: 25px;
+        font-size: 70px;
+        font-weight: bold;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        color: black;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    button {
+        padding: 15px 25px;
+        border: none;
+        border-radius: 10px;
+        color: rgb(243, 241, 241);
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .decrement {
+        background: #c02121;
+    }
+
+    .increment {
+        background: #218838;
+    }
+
+    .reset {
+        background: #555555;
+    }
+
+    button:hover {
+        opacity: 0.8;
+    }
+
+    .examples {
+        display: flex;
+        justify-content: space-around;
+        gap: 15px;
+        margin-top: 50px;
+        flex-wrap: wrap;
+    }
+
+    .box {
+        background: rgb(252, 251, 251);
+        border: 2px solid #e0e5ed;
+        border-radius: 15px;
+        padding: 20px;
+        flex: 1;
+        min-width: 150px;
+    }
+
+    .box h2 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .green {
+        color: rgb(16, 148, 16);
+    }
+
+    .red {
+        color: red;
+    }
+
+    .black {
+        color: black;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+
+    <h1> Counter Application</h1>
+
+    <div id="count">0</div>
+
+    <div class="buttons">
+
+        <button class="decrement" onclick="decrement()">
+            - Decrement
+        </button>
+
+        <button class="increment" onclick="increment()">
+            + Increment
+        </button>
+
+        <button class="reset" onclick="reset()">
+            ⟳ Reset
+        </button>
+
+    </div>
+
+    <div class="examples">
+
+        <div class="box">
+            <h2 id ="positive" class="green">0</h2>
+            
+            <p>(Positive Value)</p>
+        </div>
+
+        <div class="box">
+            <h2 id="negative" class="red">0</h2>
+            <p>(Negative Value)</p>
+        </div>
+
+        <div class="box">
+            <h2 id="zero" class="black">0</h2>
+            <p>(Zero Value)</p>
+        </div>
+
+    
+
+
+
+<script src="script.js"></script>
+
+
+</body> 
+</html>

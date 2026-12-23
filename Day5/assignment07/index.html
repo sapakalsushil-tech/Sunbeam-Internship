@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>    
+<meta charset="UTF-8">    
+<meta name="viewport" content="width=device-width, initial-scale=1.0">     
+<title>Counter Application</title>
+
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #de1111;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        background: rgb(253, 251, 251);
+        width: 90%;
+        max-width: 700px;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 35px;
+        colour: #25245c;
+    }
+
+    .input-section {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    #count {
+        background: #1f1b1b;
+        padding: 25px;
+        font-size: 70px;
+        font-weight: bold;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        color: black;
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    button {
+        padding: 15px 25px;
+        border: none;
+        border-radius: 10px;
+        color: rgb(199, 21, 21);
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+<style>
+    
+
+\</head>
+\<body>
+    <div class="coutainer">
+        <h1> to-do list</h1>
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button class="add-btn" onclick="addTask()"> + Add Task</button>
+
+
+        </div>
+        <div class="task-info">
+            <div class="info-box total">
+                Total Tasks: <span id="totalTasks">0</span>
+            </div>
+            <div class="info-box completed">
+                Completed Tasks: <span id="completedTasks">0</span>
+            </div>
+            <div class="info-box pending">
+                Pending Tasks: <span id="pendingTasks">0</span>
+            </div>
+            <ul id="taskList"></ul>
+        </div>
+    
+</body> 
+</html>

@@ -1,0 +1,193 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>To-Do List Application\</title>
+
+```
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #eef0ff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container {
+        background-color: white;
+        width: 90%;
+        max-width: 650px;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #25245c;
+    }
+
+    .input-section {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    input[type="text"] {
+        flex: 1;
+        padding: 15px;
+        font-size: 16px;
+        border: 2px solid #ddd;
+        border-radius: 10px;
+        outline: none;
+    }
+
+    button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .add-btn {
+        background-color: #7136d9;
+    }
+
+    .add-btn:hover {
+        background-color: #5421aa;
+    }
+
+    .task-info {
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .info-box {
+        flex: 1;
+        padding: 15px;
+        text-align: center;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+
+    .total {
+        background-color: #e0f0ff;
+        color: #174c91;
+    }
+
+    .completed {
+        background-color: #e1f7e5;
+        color: green;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px;
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        font-size: 17px;
+    }
+
+    .task-left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+    }
+
+    .task-text {
+        word-break: break-word;
+    }
+
+    .done {
+        text-decoration: line-through;
+        color: gray;
+    }
+
+    .delete-btn {
+        background-color: #dc2626;
+        padding: 8px 12px;
+    }
+
+    .delete-btn:hover {
+        background-color: #a91515;
+    }
+
+    @media(max-width: 500px) {
+        .input-section {
+            flex-direction: column;
+        }
+
+        .task-info {
+            flex-direction: column;
+        }
+    }
+
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="container">
+
+    <h1>📋 To-Do List</h1>
+
+    <div class="input-section">
+
+        <input type="text" id="taskInput"
+            placeholder="Enter a task...">
+
+        <button class="add-btn" onclick="addTask()">
+            + Add Task
+        </button>
+
+    </div>
+
+    <div class="task-info">
+
+        <div class="info-box total">
+            Total Tasks: <span id="totalTasks">0</span>
+        </div>
+
+        <div class="info-box completed">
+            Completed: <span id="completedTasks">0</span>
+        </div>
+
+    </div>
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+\</body> \</html>
