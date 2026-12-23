@@ -7,12 +7,12 @@ dotenv.config()
 async function displayallusers(){
     try{
         const db = await mysql.createConnection({
-            host: process.env.DB_HOST,
-            user: process.env.DB_USER,
-            password: process.env.DB_PASSWORD,
-            database: process.env.DB_NAME
+            host: process.env.localhost,
+            user: process.env.root,
+            password: process.env.sushil123,
+            database: process.env.course_management
         })
-        const [rows, fields] = await db.execute('SELECT * FROM users')
+        const [rows, fields] = await db.execute('select * from modules')
         console.log(rows)
         console.log("")
         console.log(fields)
@@ -23,5 +23,5 @@ async function displayallusers(){
     }
 }
 console.log("main begins!")
-displayAllusers()
+displayallusers()
 console.log("main goodbye!")
