@@ -23,19 +23,31 @@ else
 
 app.post("/books", async (req, res) => {
     const sql = "INSERT INTO books(title, author, price) VALUES(?,?,?)"
-    const {id, name, author, subject, price} = req.body
-    const [result]= await db.execute(sql,[id,name,author,subject,price])
-    if(result.affectedRows===1)
+
+    const { title, author, price } = req.body
+
+    const [result] = await db.execute(sql, [title, author, price])
+
+    if (result.affectedRows === 1)
         res.json("book saved")
     else
-        res.json("book not saved ")
+        res.json("book not saved")
 })
 
 app.put("/books/:bookid", async (req, res) => {
+
     const sql = "UPDATE books SET title=?, author=?, price=? WHERE bookid=?"
-    const {name,author,subject,price} = req.body
-    const [result] = await db.execute(sql,[name,author,subject,price,req.params.bookid])
-    if(result.affectedRows===1)
+
+    const { title, author, price } = req.body
+
+    const [result] = await db.execute(sql, [
+        title,
+        author,
+        price,
+        req.params.bookid
+    ])
+
+    if (result.affectedRows === 1)
         res.json("book updated")
     else
         res.json("book not updated")
