@@ -36,6 +36,7 @@ function decrement() {
 }
 
 function reset() {
+
     counter = 0;
     resetCount++;
     updateCounter();

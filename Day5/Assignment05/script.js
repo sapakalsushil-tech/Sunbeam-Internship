@@ -57,21 +57,21 @@ const students = [
 
 
 //1.Display all student records
-// function DisplayRecord() {
-//     for (let index in students) {
-//         console.log(
-//             students[index].id,
-//             students[index].name,
-//             students[index].email,
-//             students[index].course,
-//             students[index].marks,
-//             students[index].city,
-//             students[index].isActive
-//         );
-//     }
-// }
+function DisplayRecord() {
+    for (let index in students) {
+        console.log(
+            students[index].id,
+            students[index].name,
+            students[index].email,
+            students[index].course,
+            students[index].marks,
+            students[index].city,
+            students[index].isActive
+        );
+    }
+}
 
-// DisplayRecord();
+DisplayRecord();
 
 //2. Display only the name, email and course of each student using the map() method.
 // students.map((e) => e).forEach((e) => 

@@ -39,7 +39,7 @@ create table if not exists department(
 ('Sakshi', 'Kulkarni', 'sakshi@example.com', '9000000010', 'Mumbai', 'ADMIN', 2);
 
 select * from user,department;
-
+ 
 select first_name,last_name,email,phone from user;
 
 select * from user where city='pune';
